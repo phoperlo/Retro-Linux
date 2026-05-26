@@ -1,0 +1,6 @@
+{
+  "name": "Retro Linux",
+  "description": "Interactive retro Linux 0.11 shell emulator with clean CRT terminal aesthetics and custom In-Memory virtual file system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
